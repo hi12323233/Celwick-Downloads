@@ -11,8 +11,8 @@ body:
   - type: input
     id: build
     attributes:
-      label: Celwick version
-      placeholder: 1.0.0-preview.4
+      label: Celwick version or browser
+      placeholder: Windows preview 4 or browser demo in Chrome
     validations:
       required: true
   - type: dropdown
@@ -20,6 +20,8 @@ body:
     attributes:
       label: How far did you get?
       options:
+        - I tried the browser demo
+        - I saved a comic or shared a replay
         - I could not download or open the app
         - I opened Celwick
         - I previewed a sample
@@ -33,7 +35,7 @@ body:
     id: experience
     attributes:
       label: What did you try, and where did you hesitate?
-      description: One specific moment is enough. Mention whether you needed help.
+      description: One specific moment is enough. If you stopped before downloading the Windows app, what held you back?
     validations:
       required: true
   - type: textarea
