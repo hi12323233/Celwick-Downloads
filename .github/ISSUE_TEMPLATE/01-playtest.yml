@@ -1,0 +1,43 @@
+name: Preview feedback
+description: Tell us how far you got with your first short.
+title: "[Test] "
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This reply is public. Omit personal details, project files, media, logs, private prompts, secrets and account information.
+        For a suspected security issue, [report privately](https://github.com/hi12323233/Celwick-Downloads/security/advisories/new).
+  - type: input
+    id: build
+    attributes:
+      label: Celwick version
+      placeholder: 1.0.0-preview.4
+    validations:
+      required: true
+  - type: dropdown
+    id: reached
+    attributes:
+      label: How far did you get?
+      options:
+        - I could not download or open the app
+        - I opened Celwick
+        - I previewed a sample
+        - I edited a shot or line
+        - I exported a movie
+        - I made a second episode
+        - I tried something else
+    validations:
+      required: true
+  - type: textarea
+    id: experience
+    attributes:
+      label: What did you try, and where did you hesitate?
+      description: One specific moment is enough. Mention whether you needed help.
+    validations:
+      required: true
+  - type: textarea
+    id: next
+    attributes:
+      label: What would you want to make next?
+      description: A short description is fine. Keep your script and recordings private.
