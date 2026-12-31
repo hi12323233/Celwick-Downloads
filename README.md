@@ -35,3 +35,10 @@ Make a short 3D cartoon, edit individual shots and bring the same cast back for 
 Prompt generation needs your own AI connection and may use plan allowance or incur charges. The offline script test requires no paid provider. This build supports GLB export and excludes the Blender add-on, Blender runtime and optional vision tools. Automatic interpretation of footage is approximate. Projects are limited to three minutes and 60 shots.
 
 This repository hosts builds and feedback. Development happens separately. Read [security and privacy notes](SECURITY.md) before testing.
+
+## Share the cartoon challenge
+
+> Pip’s teacup is ticking. What should Bea say next? Write the punchline, play your 10-second cartoon and save it as a comic.
+> https://hi12323233.github.io/Celwick-Downloads/
+>
+> #Celwick #3DAnimation #IndieAnimation #CharacterAnimation
