@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; media-src https://github.com https://release-assets.githubusercontent.com https://objects.githubusercontent.com; base-uri 'none'; connect-src 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light">
+<title>Celwick · Make 3D cartoons with a recurring cast on Windows</title>
+<meta name="description" content="Write a punchline in a playable cartoon. Download the free Celwick Windows preview to animate a script, reuse characters, direct shots and export MP4.">
+<link rel="canonical" href="https://hi12323233.github.io/Celwick-Downloads/">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<meta property="og:title" content="Why is that teacup ticking? Write the ending in Celwick.">
+<meta property="og:description" content="Try a 10-second cartoon in your browser, then make a series with the free Windows preview.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Celwick">
+<meta property="og:url" content="https://hi12323233.github.io/Celwick-Downloads/">
+<meta property="og:image" content="https://hi12323233.github.io/Celwick-Downloads/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Bea holds a ticking teacup in a clock shop. Play Tea Time in Celwick.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Celwick · Finish the joke">
+<meta name="twitter:description" content="Try the cartoon in your browser. Bring the cast back for another episode on Windows.">
+<meta name="twitter:image" content="https://hi12323233.github.io/Celwick-Downloads/preview.jpg">
+<link rel="stylesheet" href="studio.css">
+<script src="play.js" defer></script></head>
+<body>
+<header>
+<a class="brand" href="https://hi12323233.github.io/Celwick-Downloads/"><img src="mark.svg" alt="">Celwick</a>
+<nav aria-label="Main">
+<a class="minor" href="#start">Quick start</a>
+<a class="minor" href="https://github.com/hi12323233/Celwick-Downloads/issues/new?template=01-playtest.yml">Give feedback</a>
+<a class="get" href="#windows"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Get Celwick<span> for Windows</span></a>
+</nav>
+</header>
+<main id="demo">
+<section class="player" aria-label="Animated cut">
+<div class="screen" id="screen">
+<video poster="teal-1.jpg" playsinline muted preload="auto" aria-label="Silent cartoon. Pip, a talking alarm clock, watches Bea the red panda pick up a teacup."></video>
+<img alt="" id="poster" src="teal-1.jpg">
+<div class="tag"><i></i><span id="shot">SHOT 02 / 03</span></div>
+<div id="subtitle" dir="auto"></div>
+</div>
+<div class="tools">
+<button id="play" aria-label="Play" title="Play or pause"><svg viewBox="0 0 24 24"><path id="playIcon" d="M5 3 21 12 5 21Z"/></svg></button>
+<input type="range" min="0" step=".01" value="6" max="9.53" id="progress" aria-label="Preview position in seconds">
+<time id="time">0:06 / 0:10</time>
+</div></section>
+<section class="intro">
+<div class="eyebrow">Tea Time <span></span> Browser demo</div>
+<h1>Finish the <em>joke.</em></h1>
+<p>Pip asks, “Why is that teacup ticking?”<br>Pick Bea’s cardigan, then write her answer.</p>
+</section>
+<section class="edit" aria-label="Edit Tea Time">
+<fieldset>
+<legend>Bea’s cardigan</legend>
+<div class="choices">
+<button id="teal" aria-pressed="true"><span class="swatch"></span>Teal</button>
+<button id="berry" aria-pressed="false"><span class="swatch"></span>Berry</button>
+</div></fieldset>
+<div class="row">
+<label for="line">Bea’s last line</label>
+<button id="idea"><svg viewBox="0 0 24 24"><path d="m10 4 2.2 6L18 12l-5.8 2-2.2 6-2.2-6L2 12l5.8-2zM19 2v6m-3-3h6"/></svg>Try a suggestion</button>
+</div>
+<textarea id="line" rows="2" maxlength="56" dir="auto" autocomplete="off" spellcheck="false" placeholder="Your punchline…">It needs five more minutes.</textarea>
+<div class="meter"><span id="count"></span><button id="reset"><svg viewBox="0 0 24 24"><path d="M4 11a8 8 0 1 1 2 7M4 5v6h6"/></svg>Reset</button></div>
+<div class="buttons"><button id="watch" class="solid"><svg viewBox="0 0 24 24"><path d="M5 3 21 12 5 21Z"/></svg>Watch my cut</button>
+<button class="outline" id="save"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Save comic</button></div>
+<div id="message" role="status"></div>
+<div class="shareBar"><button id="share">Copy my cut link</button><span>Includes your line and outfit.</span></div><input id="manual" readonly hidden aria-label="Copy this link">
+</section>
+</main>
+<noscript>Enable JavaScript to play the cartoon or <a href="#windows">get the Windows preview</a>.</noscript>
+<div class="trailer"><span>Silent demo · Two pre-rendered clips with editable captions</span><a href="#windows">Make a full episode on Windows ↓</a></div>
+<section id="windows" itemscope itemtype="https://schema.org/SoftwareApplication">
+<div class="downloadCopy">
+<div class="eyebrow"><span></span> 3D animation for Windows</div>
+<h2>Same cast.<br><em>Next episode.</em></h2>
+<p itemprop="description">Bring Bea and Pip back for a sequel, or create a cast of your own. Write a script offline or connect an AI director. Adjust a camera, change a voice take and export your cartoon as an MP4.</p>
+<meta itemprop="name" content="Celwick">
+<meta itemprop="operatingSystem" content="Windows 11 x64">
+<meta itemprop="applicationCategory" content="MultimediaApplication">
+<meta itemprop="softwareVersion" content="1.0.0-preview.4">
+<meta itemprop="fileSize" content="157 MB">
+<div itemprop="offers" itemscope itemtype="https://schema.org/Offer"><meta itemprop="price" content="0"><meta itemprop="priceCurrency" content="USD"></div>
+<a href="https://github.com/hi12323233/Celwick-Downloads/releases/download/v1.0.0-preview.4/Celwick-1.0.0-preview.4-win-x64.zip" itemprop="downloadUrl" class="get large"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download for Windows x64</a>
+<div class="version">Free preview 4 · 157 MB ZIP · Unsigned</div>
+<div class="more"><a href="https://github.com/hi12323233/Celwick-Downloads/releases/download/v1.0.0-preview.4/SHA256SUMS.txt">SHA-256</a> · <a href="https://github.com/hi12323233/Celwick-Downloads/releases/tag/v1.0.0-preview.4">Release notes</a> · <button id="link">Copy site link</button></div>
+<input id="siteLink" type="text" value="https://hi12323233.github.io/Celwick-Downloads/" readonly hidden aria-label="Site link">
+</div>
+<a class="shotCard" href="series-studio.png" aria-label="View the Series Studio screenshot at full size"><img itemprop="screenshot" src="series-studio.png" width="1510" height="980" loading="lazy" alt="Series Studio remembers Bea, Pip, their voices and their clock shop while you write episode two."></a>
+</section>
+<section id="start">
+<div class="eyebrow">Quick start <span></span> No AI account needed</div>
+<h2>Try <em>Tea Time</em> offline.</h2>
+<div class="steps">
+<article><h3>01 &nbsp; Open Celwick</h3>
+<p>Use Windows 11 x64 with WebGL 2 and an installed desktop speech voice. Compare the ZIP with the checksum, extract the whole folder and open <strong>Celwick.exe</strong>. This is an unsigned test build. Keep Windows protections on.</p></article>
+<article><h3>02 &nbsp; Meet the cast</h3>
+<p>In <strong>Series Studio</strong>, pick <strong>Clock shop</strong>, name the series and choose <strong>Start series</strong>. Open <strong>Next episode → Script · offline</strong> and try these two lines.</p>
+<div class="sample"><p id="sample">Pip: Is my tea ticking?<br>Bea: It needs five more minutes!</p><button id="copyScript">Copy script</button></div></article>
+<article><h3>03 &nbsp; Make the cut</h3>
+<p>Change the last line and preview it. To save an MP4, choose <strong>Enable video export</strong> and install the verified FFmpeg package from GitHub or a matching local ZIP. Then turn on automatic rendering and generate episode two.</p></article>
+</div>
+<div class="faq">
+<details><summary>What’s free, and what needs a connection?</summary><p>The browser demo and Windows preview are free. The editor can animate an offline script with local voices. AI prompts use your own connected service and may use plan allowance or incur charges. Video export needs a separate one-time FFmpeg setup.</p></details>
+<details><summary>Can I try this on a phone or Mac?</summary><p>Play the sample, change the caption or save a comic in your browser. The editor currently runs on Windows x64. Use “Copy site link” to open it on a Windows computer.</p></details>
+<details><summary>What’s included in the Windows preview?</summary><p>Series Studio, editable 3D shots, WAV retakes, Windows speech, GLB export and optional MP4 output. Projects are limited to 60 shots and three minutes. The Blender add-on, Blender runtime and vision tools are separate.</p></details>
+<details><summary>Where do my edits go?</summary><p>The demo runs in your browser and fetches silent sample videos from GitHub. Your line stays in the tab unless you share a comic or copy your cut link. Anyone with that link can read your line. This site uses no tracking scripts. <a href="https://github.com/hi12323233/Celwick-Downloads/blob/main/SECURITY.md">Read the desktop privacy notes.</a></p></details>
+</div>
+</section>
+<footer>
+<a class="brand" href="#demo"><img src="mark.svg" alt="">Celwick</a>
+<div><a href="https://github.com/hi12323233/Celwick-Downloads/issues/new?template=01-playtest.yml">Test feedback</a><a href="https://github.com/hi12323233/Celwick-Downloads/issues/new?template=02-bug.yml">Report a bug</a><a href="https://github.com/hi12323233/Celwick-Downloads">GitHub</a></div>
+</footer>
+</body></html>
